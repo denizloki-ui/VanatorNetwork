@@ -1,0 +1,12 @@
+{
+    "version":  "1.1.4",
+    "tag":  "v1.1.4",
+    "name":  "Vanator Network v1.1.4",
+    "release_notes":  "[Zorunlu / Mandatory] v1.1.4: Root CA sertifika rotasyonu + server manifest/mirror + NSIS /T kaldirildi",
+    "download_url":  "https://github.com/denizloki-ui/VanatorNetwork/releases/download/v1.1.4/VanatorNetworkSetup.exe",
+    "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorNetworkSetup.exe",
+    "sha256":  "097caa5e2d571184b5d9d29acd23d8e946af9cfdc251a237751a8f43a11dfd8c",
+    "size":  10436664,
+    "mandatory":  true,
+    "published_at":  "2026-12-29"
+}
